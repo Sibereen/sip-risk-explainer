@@ -10,3 +10,10 @@ Baseline = deterministic fixed monthly return (ignores volatility). Model = 1,00
 Synthetic normal returns; no fees, taxes, inflation, fund selection or market regimes. Not investment advice, no promised returns. Verify with a licensed adviser before decisions.
 ## Attribution
 Python standard library only. No external datasets.
+
+## Evaluation results (reproducible, seed 42, 1,000 paths)
+| Scenario | Baseline | Median | 10th pct | 90th pct | Below invested |
+|---|---|---|---|---|---|
+| Medium risk, 5000x60 | 386,184 | 380,424 | 296,482 | 481,638 | 11.2% |
+| High risk, 5000x60 | 386,184 | 367,087 | 237,687 | 552,605 | 28.1% |
+Baseline hides downside; simulation exposes it. Educational only.

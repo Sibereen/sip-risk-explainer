@@ -1,5 +1,5 @@
 """SIP Risk Explainer - educational, synthetic data only. Not investment advice."""
-import argparse, math, random, statistics
+import argparse, random, statistics
 
 def simulate(monthly=5000, months=60, mu=0.008, sigma=0.04, seed=42, paths=1000):
     rng=random.Random(seed); finals=[]
